@@ -1,6 +1,6 @@
 # 🚗 Uber Ride Analytics 2024
 
-![Uber Ride Analytics](https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=800&q=80)
+![Uber Ride Analytics](https://ubernewsroomapi.10upcdn.com/wp-content/uploads/2025/08/1X2A9566-1-1080x540.jpg)
 
 ![Dashboard GIF](https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif)
 
